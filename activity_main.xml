@@ -1,0 +1,59 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/background" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Smart Expense Tracker" android:textColor="@color/text"
+            android:textSize="25sp" android:textStyle="bold"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Understand your money. Spend smarter."
+            android:textColor="@color/muted" android:textSize="14sp" android:layout_marginTop="5dp"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:background="@drawable/card_bg"
+            android:padding="18dp" android:layout_marginTop="22dp">
+            <TextView android:text="Available Balance" android:textColor="@color/muted"
+                android:textSize="14sp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <TextView android:id="@+id/tvBalance" android:text="Rs. 0.00"
+                android:textColor="@color/text" android:textSize="30sp" android:textStyle="bold"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7dp"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:layout_marginTop="18dp">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:text="Total Income" android:textColor="@color/muted"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView android:id="@+id/tvIncome" android:text="Rs. 0.00"
+                        android:textColor="@color/green" android:textStyle="bold" android:textSize="18sp"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp"/>
+                </LinearLayout>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:text="Total Expenses" android:textColor="@color/muted"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView android:id="@+id/tvExpense" android:text="Rs. 0.00"
+                        android:textColor="@color/red" android:textStyle="bold" android:textSize="18sp"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp"/>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:text="Quick Actions" android:textColor="@color/text" android:textSize="18sp"
+            android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="25dp" android:layout_marginBottom="12dp"/>
+        <Button android:id="@+id/btnAdd" android:text="Add Transaction"
+            android:textAllCaps="false" android:textColor="#FFFFFF" android:background="@drawable/button_bg"
+            android:layout_width="match_parent" android:layout_height="54dp"/>
+        <Button android:id="@+id/btnHistory" android:text="Transaction History"
+            android:textAllCaps="false" android:layout_width="match_parent" android:layout_height="54dp"
+            android:layout_marginTop="10dp"/>
+        <Button android:id="@+id/btnReport" android:text="Monthly Report"
+            android:textAllCaps="false" android:layout_width="match_parent" android:layout_height="54dp"
+            android:layout_marginTop="10dp"/>
+        <TextView android:text="Recent Transactions" android:textColor="@color/text" android:textSize="18sp"
+            android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="25dp" android:layout_marginBottom="8dp"/>
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/recentList"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false"/>
+    </LinearLayout>
+</ScrollView>

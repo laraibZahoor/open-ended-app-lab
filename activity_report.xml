@@ -1,0 +1,25 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/background" android:padding="20dp">
+    <TextView android:text="Monthly Report" android:textColor="@color/text" android:textSize="25sp"
+        android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    <TextView android:id="@+id/tvMonth" android:text="Current month"
+        android:textColor="@color/muted" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"/>
+    <LinearLayout android:orientation="vertical" android:background="@drawable/card_bg"
+        android:padding="18dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="20dp">
+        <TextView android:text="Income" android:textColor="@color/muted" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/tvReportIncome" android:text="Rs. 0.00" android:textSize="22sp"
+            android:textStyle="bold" android:textColor="@color/green" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <TextView android:text="Expenses" android:textColor="@color/muted" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18dp"/>
+        <TextView android:id="@+id/tvReportExpense" android:text="Rs. 0.00" android:textSize="22sp"
+            android:textStyle="bold" android:textColor="@color/red" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <TextView android:text="Net Savings" android:textColor="@color/muted" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18dp"/>
+        <TextView android:id="@+id/tvSavings" android:text="Rs. 0.00" android:textSize="24sp"
+            android:textStyle="bold" android:textColor="@color/purple" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    </LinearLayout>
+    <TextView android:text="Tip: Add every transaction to keep your report accurate."
+        android:textColor="@color/muted" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"/>
+</LinearLayout>
